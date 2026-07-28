@@ -14,7 +14,6 @@ My work spans Infrastructure as Code, CI/CD automation, containerization, observ
 
 ---
 
-
 # ⭐ Flagship Projects
 
 Together, these two projects demonstrate a complete production workflow—from provisioning cloud infrastructure to deploying and operating applications on top of it.
@@ -61,14 +60,13 @@ The project demonstrates how applications move from source code to production th
 
 ---
 
-
 # 🏗 How I Build Production Systems
 
 Rather than treating my repositories as isolated projects, I build them as different stages of a production engineering workflow.
 
 Starting with cloud infrastructure, I automate deployments, operate and observe running systems, strengthen security, and continuously improve the platform through automation and documentation.
 
-  ```mermaid
+```mermaid
 flowchart LR
 
     A["🏗 Provision"] --> B["🚀 Deploy"]
@@ -120,8 +118,8 @@ flowchart LR
     click P9 "https://github.com/mosesekerin/swiftdeploy" "Open Repository"
     click P10 "https://github.com/mosesekerin/DevOps-Sandbox" "Open Repository"
 ```
----
 
+---
 
 ## 🛠 Tech Stack
 
@@ -131,20 +129,51 @@ flowchart LR
 
 ---
 
-
 # 📂 Engineering Projects
+
+## 🔄 End-to-End DevOps Pipelines
+
+### 🚀 [NotesApp: Infrastructure Evolution Pipeline](https://github.com/mosesekerin/systems-evolution-lab)
+
+A complete journey from manual bash provisioning to a fully automated CI/CD pipeline. This project demonstrates how to evolve an infrastructure system through five distinct stages, solving real problems at each step.
+
+**Evolution:** Bash → Terraform → Ansible → Docker → GitHub Actions CI/CD
+
+### Highlights
+
+- 📊 5-stage infrastructure evolution documented
+- 🔄 100% automated deployment pipeline (~90 seconds)
+- 📝 Complete engineering documentation (5,000+ lines)
+- 🛠️ Terraform Infrastructure as Code
+- ⚙️ Ansible idempotent configuration management
+- 🐳 Docker containerization with layer caching
+- 🔐 GitHub Actions CI/CD automation
+- 🔍 8+ production issues debugged & documented
+
+**Tech:** Terraform • Ansible • Docker • GitHub Actions • AWS • Bash • Systemd
+
+---
 
 ## 🔒 Security & Reliability
 
 ### 🛡️ [Real-Time Anomaly Detection Engine](https://github.com/mosesekerin/Real-time-anomaly-detection-engine)
 
-Python-based security platform that continuously analyzes Nginx traffic, detects suspicious behavior, and automatically blocks malicious IP addresses using statistical anomaly detection.
+Python-based security platform that detects and automatically blocks malicious traffic by analyzing Nginx logs in real-time using statistical anomaly detection and kernel-level network controls.
 
-**Highlights**
+**Approach:** Statistical signals (Z-score, rate anomalies, error surges) → Automated blocking (iptables) → Intelligent escalation → Real-time alerting
 
-- 200+ automated tests
-- <1 ms detection latency
-- <50 ms automated response
+### Highlights
+
+- 📊 4-signal statistical anomaly detection
+- ⚡ <1ms detection latency, <50ms automated response
+- 🔒 Kernel-level IP blocking via iptables
+- 🚨 Intelligent 4-level violation escalation
+- 📲 Real-time Slack webhook alerts
+- 🎯 200+ automated tests (100% passing)
+- 📈 Live dashboard with real-time metrics
+- 🧵 5-threaded concurrent daemon architecture
+
+**Tech:** Python • Threading • iptables • Flask • Slack • JSON • systemd
 
 ---
 
@@ -154,7 +183,6 @@ A deployment automation platform implementing canary deployments, policy-as-code
 
 ---
 
-
 ## ⚙️ Platform Engineering
 
 ### 🧪 [DevOps Sandbox Platform](https://github.com/mosesekerin/DevOps-Sandbox)
@@ -162,7 +190,6 @@ A deployment automation platform implementing canary deployments, policy-as-code
 A platform engineering lab for experimenting with ephemeral environments, Docker orchestration, automation, and chaos engineering practices.
 
 ---
-
 
 ## 🤖 Automation
 
@@ -172,13 +199,11 @@ Production-ready Telegram bot featuring scheduling, persistent storage, Docker d
 
 ---
 
-
 ## 🌍 Product Development
 
 ### 🏥 [CuraMap — Best Project, Karatu Cohort 2024](https://codes-tau.vercel.app/)
 
 Co-led the development of a web platform that aggregates registered online pharmacies, helping patients search for medication availability and order from verified providers.
-
 
 🏆 **Awarded Best Project — Karatu Cohort 2024**
 
@@ -194,7 +219,6 @@ Co-led the development of a web platform that aggregates registered online pharm
 
 ---
 
-
 ## 🌱 Currently Building
 
 - Site Reliability Engineering
@@ -202,7 +226,6 @@ Co-led the development of a web platform that aggregates registered online pharm
 - Cloud Security
 
 ---
-
 
 # 💡 Engineering Philosophy
 
@@ -217,7 +240,6 @@ The systems I build are guided by a few core principles.
 
 ---
 
-
 ## 🌐 Let's Connect
 
 💼 [**LinkedIn**](https://linkedin.com/in/oluwatimileyin-ekerin-7836b7203)
@@ -231,7 +253,6 @@ The systems I build are guided by a few core principles.
 ---
 
 # 📈 Open Source Activity
-
 
 <p align="center">
 

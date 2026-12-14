@@ -26,6 +26,12 @@ Designed and automated a production-ready AWS environment using Terraform and Gi
 
 This project provisions and manages cloud infrastructure as code while enabling automated infrastructure updates, secure authentication, monitoring, centralized logging, HTTPS, and operational visibility.
 
+## Architecture At a Glance
+
+<p align="center">
+  <img src="asset/Cloud_Infrastructure_Platform.png" alt="GitHub Banner" width="100%">
+</p>
+
 ### Highlights
 
 - ☁️ AWS Infrastructure as Code with Terraform
@@ -46,6 +52,12 @@ This project provisions and manages cloud infrastructure as code while enabling 
 Built and deployed a production-style microservices application onto the infrastructure platform above.
 
 The project demonstrates how applications move from source code to production through automated testing, containerization, security scanning, deployment, monitoring, and operational troubleshooting.
+
+## Architecture At a Glance
+
+<p align="center">
+  <img src="asset/Application_Delivery_Platform.png" alt="Architectural Image" width="100%">
+</p>
 
 ### Highlights
 
@@ -138,6 +150,12 @@ flowchart LR
 A complete journey from manual bash provisioning to a fully automated CI/CD pipeline. This project demonstrates how to evolve an infrastructure system through five distinct stages, solving real problems at each step.
 
 **Evolution:** Bash → Terraform → Ansible → Docker → GitHub Actions CI/CD
+
+## Architecture At a Glance
+
+<p align="center">
+  <img src="asset/Gemini_Generated_Image_179ffz179ffz179f.jpg" alt="GitHub Banner" width="100%">
+</p>
 
 ### Highlights
 

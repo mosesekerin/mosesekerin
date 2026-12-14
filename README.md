@@ -180,6 +180,12 @@ Python-based security platform that detects and automatically blocks malicious t
 
 **Approach:** Statistical signals (Z-score, rate anomalies, error surges) → Automated blocking (iptables) → Intelligent escalation → Real-time alerting
 
+## Architecture At a Glance
+
+<p align="center">
+  <img src="asset/Anomaly_Detection_Engine.png" alt="GitHub Banner" width="100%">
+</p>
+
 ### Highlights
 
 - 📊 4-signal statistical anomaly detection
